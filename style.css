@@ -1,0 +1,540 @@
+/* common css */
+*{
+    margin: 0px;
+    padding: 0px;
+text-transform: capitalize;
+}
+.container{
+    width: 1240px;
+    margin: 0 auto;
+}
+ul{
+    list-style: none;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.box{
+    width: 1240px;
+    display: flex;
+}
+
+
+/* common css */
+
+
+/*====================
+ navber-part-start
+ ==================== */
+nav{
+    background: black;
+    padding: 5px 0px;
+
+}
+
+
+ nav .box{
+    justify-content: space-between;
+align-items: center;
+
+}
+
+
+nav .box .menu-part ul{
+    display: flex;
+    column-gap: 30px;
+    align-items: center;
+}
+
+nav .box .menu-part ul li a span{
+    color: white;
+    lighting-color: 100%;
+      font-family: "Poppins", sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+}
+
+nav .box .menu-part ul li a{
+    color: rgba(255, 255, 255, 0.623);
+      font-family: "Poppins", sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      transition: .2s;
+}
+
+nav .box .menu-part ul li a:hover{
+    color: white;
+    lighting-color: 100%;
+
+}
+
+nav .box .button-part a{
+    font-size: 24px;
+    font-weight: 600;
+        font-family: "Poppins", sans-serif;
+        color: black;
+        transition: .4s;
+}
+
+nav .box .button-part a:hover{
+    color: white;
+}
+
+
+ /*====================
+ navber-part-end
+ ==================== */
+
+
+ /*=========================
+ banner-part-start 
+ ========================== */
+.banner-part {
+background-image: url(./image/backgraund.jpg);
+background-size: cover;
+animation: tow 15s infinite;
+}
+
+@keyframes tow{
+    0%{
+        background-image: url(./image/backgraund.jpg);
+        background-size: cover;
+    }
+    25%{
+   background-image: url(./image/backgraund.jpg);
+        background-size: cover;
+
+        background-image: url(./image/backgraud2.jpg);
+        background-size: cover;
+    }
+    50%{
+  background-image: url(./image/backgraud2.jpg);
+        background-size: cover;
+
+
+        background-image: url(./image/backgraund3.jpg);
+        background-size: cover;
+    }
+    75%{
+  background-image: url(./image/backgraund3.jpg);
+        background-size: cover;
+
+        background-image: url(./image/backgraud4.jpg);
+        background-size: cover;
+    }
+100%{
+
+  background-image: url(./image/backgraud4.jpg);
+        background-size: cover;
+
+    background-image: url(./image/backgraund.jpg);
+    background-size: cover;
+}
+ 
+}
+
+.banner-part .box .banner-content{
+    width: 1240px;
+}
+
+
+.banner-part .box .banner-content h1{
+    color: white;
+    font-size: 120px;
+      font-family: "Poppins", sans-serif;
+      font-weight: 800;
+      text-align: center;
+      height: 140px;
+      padding-bottom: 10px;
+      padding-top: 50px;
+     
+}
+
+.banner-part .box .banner-content h2{
+    font-size: 35px;
+    font-weight: 500;
+     font-family: "Poppins", sans-serif;
+     color: white;
+   text-align: center;
+   padding-bottom: 40px;
+}
+ 
+.banner-part .box .banner-content a{
+    font-size: 22px;
+    color: white;
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+    background: #006dcc;
+    padding: 15px 40px;
+    border-radius: 10px;
+    display: inline-block;
+    transition: .5s;
+}
+
+.banner-part .box .banner-content a:hover{
+   background-color: #0044cc;
+}
+
+.banner-part .box .banner-content .banner-a{
+    display: flex;
+    width: 1240px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+}
+
+
+.banner-part .box .banner-content .banner-a li a{
+    font-size: 14px;
+    background: none;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.562);
+    padding: 0 15px;
+    text-decoration: none;
+    transition: .4s;
+      font-family: "Poppins", sans-serif;
+}
+.banner-part .box .banner-content .banner-a li a:hover{
+    text-decoration: underline;
+    color: white;
+    lighting-color: 100%;
+}
+
+.banner-part .box .banner-content .banner-a li p span{
+ color: rgba(255, 255, 255, 0.308);
+ text-decoration: none;
+   font-family: "Poppins", sans-serif;
+}
+
+
+.banner-part .box .banner-content .banner-box{
+  display: flex;
+  width: 1240px;
+  justify-content: center;
+}
+.banner-part .box .banner-content .banner-box .banner-box-content{
+      width: 400px;
+height: 180px;
+  border-radius: 15px;
+  display: flex;
+  background: rgb(0, 0, 0,0.8);
+}
+
+.banner-part .box .banner-content .banner-box .banner-box-content .left-part{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.banner-part .box .banner-content .banner-box .banner-box-content .left-part .left-img{
+    width: 160px;
+    height: 100px;
+
+}
+.banner-part .box .banner-content .banner-box .banner-box-content .left-part .left-img img{
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+.banner-part .box .banner-content .banner-box .banner-box-content .right-part{
+        width: 50%;
+    height: 100%;
+
+}
+
+.banner-part .box .banner-content .banner-box .banner-box-content .right-part a{
+    background: none;
+    font-size: 14px;
+    width: 180px;
+    padding-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 0;
+    text-decoration: none;
+     font-family: "Poppins", sans-serif;
+     font-weight: 400;
+     transition: .4s;
+    }
+
+ .banner-part .box .banner-content .banner-box .banner-box-content .right-part a:hover{
+    text-decoration: underline;
+ }   
+
+
+ .banner-part .box .banner-content .banner-box .banner-box-content .right-part a span{
+    color: #cdbfe3 !important;
+
+ }
+ /*=========================
+ banner-part-end 
+ ========================== */
+
+
+ /* =========================
+  introduicing-bootstarp-start
+ ==============================*/
+.ib-part .box {
+   margin-top: 40px;
+   
+}
+ .ib-part .box .ib-content{
+    width: 1240px;
+ 
+ }
+
+ .ib-part .box .ib-heading{
+    width: 1200px;
+    background: #d9edf7;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    transition: .5s;
+    margin:  0 auto;
+    margin-bottom: 60px;
+}
+
+
+.ib-part .box .ib-heading:hover{
+
+    border-color:#bce8f1 ;
+}
+
+
+ .ib-part .box .ib-heading p{
+    font-size: 16px;
+    font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  color: #006dcc;
+ }
+
+  .ib-part .box .ib-heading p a{
+    font-size: 18px;
+    font-weight: 700;
+    font-family: "Poppins", sans-serif;
+    color: #0088cc;
+    text-decoration: none;
+    transition: .4s;
+  }
+
+  .ib-part .box .ib-heading p a:hover{
+    text-decoration: underline;
+  }
+
+   .ib-part .box .ib-content h1{
+    font-size: 60px;
+    font-weight: 600;
+      font-family: "Poppins", sans-serif;
+     color:   #5a5a5a ;
+     text-align: center;
+   }
+   .ib-part .box .ib-content h4{
+    font-size: 20px;
+    color: #999;
+    text-align: center;
+ font-family: "Poppins", sans-serif;
+   }
+
+ .ib-part .box .ib-content .ib-cards{
+    display: flex;
+    justify-content: space-between;
+ }  
+
+
+
+     .ib-part .box .ib-content .ib-cards .card{
+        width: 393.3333333333333px;
+        height: 400px;
+        padding-top: 50px;
+     }
+.ib-part .box .ib-content .ib-cards .card .ib-image{
+width: 393.3333333333333px;
+height: 200px;
+
+}
+.ib-part .box .ib-content .ib-cards .card .ib-image img{
+    width: 100%;
+    height: 100%;
+}
+
+.ib-part .box .ib-content .ib-cards .card .ib-text{
+    width: 393.3333333333333px;
+
+}
+.ib-part .box .ib-content .ib-cards .card .ib-text h5{
+    font-size: 31.5px;
+    font-weight: 400;
+      font-family: "Poppins", sans-serif;
+      color: #5a5a5a;
+      text-align: center;
+      width: 370px;
+      padding-top: 30px;
+      padding-bottom: 5px;
+}
+
+.ib-part .box .ib-content .ib-cards .card .ib-text p{
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 500;
+      font-family: "Poppins", sans-serif;
+      color: #5a5a5a;
+      width: 370px;
+text-align: center;
+}
+
+.ib-part .box .ib-content .ib-cards .card .ib-text p a{
+    color: #0088cc;
+    text-decoration: none;
+    transition: .5s;
+}
+
+.ib-part .box .ib-content .ib-cards .card .ib-text p a:hover{
+    text-decoration: underline;
+}
+
+ /* ===========================
+  introduicing-bootstarp-end
+ ============================== */
+
+
+ /* ==============================
+ built-part-start
+ ================================= */
+   .bw-part{
+    margin-top: 150px;
+   }
+
+   .bw-part .box .bw-content{
+    width: 1240px;
+   }
+  .bw-part .box .bw-content h1{
+    font-size: 60px;
+    font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  color: #5a5a5a;
+  }
+  .bw-part .box .bw-content p{
+    font-size: 20px;
+    font-weight: 400;
+      font-family: "Poppins", sans-serif;
+      color: #999;
+      text-align: center;
+  }
+
+
+  .bw-part .box .bw-content p a{
+    font-weight: 500;
+   color: #0088cc;
+   text-decoration: none;
+   transition: .5s;
+   padding-bottom: 50px;
+  }
+
+  .bw-part .box .bw-content p a:hover{
+    text-decoration: underline;
+  }
+
+.bw-part .box .bw-content .bw-cards{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+    padding-bottom: 80px;
+}
+
+
+  .bw-part .box .bw-content .bw-cards .bw-card{
+    width: 280px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid transparent;
+    transition: .5s;
+    border-radius: 7px;
+  }
+ .bw-part .box .bw-content .bw-cards .bw-card:hover{
+border-color: #0044cc;
+ }
+
+
+.bw-part .box .bw-content .bw-cards .bw-card .bw-image{
+    width: 270px;
+    height: 243px;
+    border-radius: 7px;
+}
+.bw-part .box .bw-content .bw-cards .bw-card .bw-image  img{
+    width: 100% ;
+    height: 100%;
+    border-radius: 7px;
+}
+
+  /* ==============================
+ built-part-end
+ ================================= */
+
+
+ /* ======================
+ footer-part-start
+ ==========================*/
+.f-part{
+    background: #33333310;
+    border-top: 1px solid rgba(0, 0, 0, 0.089);
+}
+
+
+ .f-part .box .f-content{
+    width: 1240px;
+    padding-top: 40px;
+}
+
+.f-part .box .f-content p{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: #5a5a5a;
+    width: 610px;
+    text-align: center;
+    margin: 0 auto;
+    line-height: 1.5;
+    padding-bottom: 20px;
+}
+
+.f-part .box .f-content p a{
+    color: #0088cc;
+    text-decoration: none;
+    transition: .5s;
+}
+
+
+.f-part .box .f-content p a:hover{
+    text-decoration: underline;
+}
+
+.f-part .box .f-content li{
+    text-align: center;
+      padding-bottom: 40px;
+}
+
+.f-part .box .f-content li a{
+    font-size: 16px;
+    font-weight: 400;
+      font-family: "Poppins", sans-serif;
+      text-decoration: none;
+      transition: .5s;
+      color: #0088cc;
+     padding-left: 7.5px;
+     padding-right: 7.5px;
+    
+}
+
+.f-part .box .f-content li a:hover{
+    text-decoration: underline;
+}
+
+  /* ======================
+ footer-part-end
+ ==========================*/
